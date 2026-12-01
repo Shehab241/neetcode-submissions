@@ -1,0 +1,16 @@
+public class Solution {
+    public int FindMaxConsecutiveOnes(int[] nums) {
+        int maxone=0;
+        int count=0;
+        for(int i=0;i<nums.Length;i++){
+            if(nums[i]==1){
+                count++;
+            } else {
+                count=0;
+            }
+            maxone=Math.Max(count,maxone);
+
+        }
+        return maxone;
+    }
+}
